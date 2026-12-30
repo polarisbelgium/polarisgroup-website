@@ -1,0 +1,37 @@
+name: Restore website binary assets
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/restore-site-assets.yml]
+permissions:
+  contents: write
+jobs:
+  restore:
+    if: github.repository == 'polarisbelgium/polarisgroup-website' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Decode and verify original assets
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, shutil
+          from pathlib import Path
+          manifest = {"assets/cormorant-garamond-latin-500-normal-X0buVreZ.woff2": "29861a916d28720bb9ddc1c58b58339ef0f110a89fe485d19e3ccae0e07a8fd3", "assets/cormorant-garamond-latin-600-normal-BJ_2uknN.woff2": "207d09177a4125eecc8541ad74e1ee44667c61988a0fe83e08723e29b2bee79e", "assets/outfit-latin-400-normal-C9W5K76E.woff2": "8eb29aab730e23107cb9c099ce4850130f38a15eafefc1a6fe7319aca1ad9bcc", "assets/outfit-latin-500-normal-B4qcjdHo.woff2": "f0798defa682f47e41d9eb4c9ce888d951a14308308815bf8c8f0e6e3e472742", "assets/outfit-latin-600-normal-CKIE8OL8.woff2": "5bfedc3097b26c546d3775726b469eb57011a203329db5223216806669f137b9", "og.jpg": "bd20678a32e4cb321046a56963d66c5a9ce0f7142b0caac2b96c3d37f8abe0e5"}
+          for target, expected in manifest.items():
+              source = Path('.binary-transfer') / (Path(target).name + '.b64')
+              data = base64.b64decode(source.read_text(), validate=False)
+              if hashlib.sha256(data).hexdigest() != expected:
+                  raise SystemExit('Checksum mismatch: ' + target)
+              Path(target).write_bytes(data)
+          shutil.rmtree('.binary-transfer')
+          Path('.github/workflows/restore-site-assets.yml').unlink()
+          PY
+      - name: Commit assets to main
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41882+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Add original website fonts and social preview image'
+          git push origin HEAD:refs/heads/gh-pages
