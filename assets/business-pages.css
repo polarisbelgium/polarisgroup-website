@@ -1,0 +1,53 @@
+/* Dedicated business pages. Uses the existing Polaris theme and shared header/footer. */
+.business-crumb{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:0 0 1.65rem;padding:0;list-style:none;color:var(--muted);font-size:.86rem}
+.business-crumb li+li::before{content:"/";margin-right:.45rem;color:var(--gold)}
+.business-crumb a{color:inherit;text-decoration:underline;text-underline-offset:.18em}
+.business-crumb [aria-current]{color:var(--ink)}
+.business-detail-hero{padding-top:2.4rem}
+.business-detail-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:clamp(1.5rem,4vw,4rem)}
+.business-detail-hero h1{max-width:16ch;font-size:clamp(2.6rem,5vw,4.35rem)}
+.business-hero-copy{min-width:0}
+.business-detail-figure{margin:0;min-width:0;perspective:1000px}
+.business-atlas{display:block;width:100%;aspect-ratio:1/1;background-image:url('/assets/business-atlas.webp');background-repeat:no-repeat;background-size:300% 200%;background-color:transparent;opacity:.96;filter:drop-shadow(0 10px 22px #d4b06a20);mask-image:radial-gradient(ellipse at center,#000 43%,#000 65%,transparent 99%);-webkit-mask-image:radial-gradient(ellipse at center,#000 43%,#000 65%,transparent 99%)}
+.business-atlas--gold{background-position:0 0}
+.business-atlas--diamond{background-position:50% 0}
+.business-atlas--mining{background-position:100% 0}
+.business-atlas--agri{background-position:0 100%}
+.business-atlas--partnership{background-position:50% 100%}
+.business-atlas--overview{background-position:100% 100%}
+.business-detail-figure .business-atlas,.business-hero .hero-fallback .business-atlas{animation:polaris-glass-float 7s ease-in-out infinite;transform-origin:center;transform-style:preserve-3d}
+.business-hero .hero-fallback .business-atlas{width:min(100%,var(--hero-scene-height,460px));margin:auto;max-height:100%}
+@keyframes polaris-glass-float{0%,100%{transform:translateY(0) rotateY(-2deg)}50%{transform:translateY(-9px) rotateY(2deg)}}
+.business-detail-figure figcaption{text-align:center;color:var(--muted);font-size:.77rem;margin:.5rem 0 0}
+.business-directory-section{padding-top:2rem}
+.business-directory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}
+.business-link-card{display:flex;min-width:0;flex-direction:column;overflow:hidden;text-decoration:none;color:var(--ink);border:1px solid transparent;border-radius:16px;background:linear-gradient(145deg,#17263b59,#0b122022);box-shadow:none;perspective:900px;transition:background .2s,transform .2s}
+.business-link-card:hover,.business-link-card:focus-visible{color:var(--ink);background:linear-gradient(145deg,#1d304b80,#0b122044);transform:translateY(-3px)}
+.business-link-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.business-link-card .business-atlas{border:0;transition:transform .65s cubic-bezier(.2,.65,.3,1)}
+@media(hover:hover){.business-link-card:hover .business-atlas{transform:rotateX(5deg) rotateY(-7deg) translateY(-4px) scale(1.035)}}
+.business-link-text{flex:1;display:flex;flex-direction:column;gap:.55rem;padding:1.15rem 1.25rem 1.25rem}
+.business-link-text strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.7rem;line-height:1.1;font-weight:600}
+.business-link-text>span{font-size:.92rem;color:var(--muted);line-height:1.5}
+.business-link-text .business-card-action{margin-top:auto;padding-top:.45rem;color:var(--gold);font-size:.87rem;font-weight:600}
+.business-scope{padding-top:3rem}
+.business-scope-grid .card h3{margin:0 0 .75rem}
+.business-scope-grid .card p,.business-reference p{color:var(--muted)}
+.business-enquiry-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:2rem;align-items:start}
+.business-enquiry-list{padding-left:1.25rem;color:var(--muted);margin:1rem 0 1.5rem}
+.business-enquiry-list li{margin:.65rem 0;padding-left:.2rem}
+.business-enquiry-list li::marker{color:var(--gold)}
+.business-qualification{font-size:.92rem;color:var(--muted);max-width:68ch}
+.business-reference{align-self:start}
+.business-reference h3{margin:0 0 .75rem}
+.business-text-link,.business-all-link a{display:inline-block;margin-top:.85rem;color:var(--gold);font-weight:600;text-underline-offset:.2em}
+.business-related-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:850px}
+.business-related-grid .business-link-card{display:grid;grid-template-columns:minmax(100px,.9fr) minmax(0,1.1fr);align-items:center}
+.business-related-grid .business-link-text strong{font-size:1.45rem}
+.business-related-grid .business-link-text{padding:1rem}
+.business-cta-actions{display:flex;flex-wrap:wrap;gap:.65rem;flex-shrink:0;max-width:100%}
+.business-all-link{margin-top:.8rem}
+@media(max-width:920px){.business-detail-grid{grid-template-columns:1fr;gap:1.5rem}.business-detail-figure{max-width:460px;margin-inline:auto;width:100%}.business-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.business-detail-hero h1{max-width:19ch}.business-enquiry-grid{grid-template-columns:1fr}.business-related-grid .business-link-card{grid-template-columns:1fr}.business-related-grid{max-width:none}}
+@media(max-width:560px){.business-directory{grid-template-columns:1fr}.business-link-card{display:grid;grid-template-columns:minmax(92px,.66fr) minmax(0,1fr);align-items:center}.business-link-text{padding:.8rem .9rem}.business-link-text strong{font-size:1.45rem}.business-link-text>span{font-size:.84rem}.business-related-grid .business-link-card{grid-template-columns:minmax(92px,.66fr) minmax(0,1fr)}.business-related-grid .business-link-text{padding:.8rem .9rem}.business-detail-hero{padding-top:1.4rem}.business-detail-hero h1{font-size:clamp(2.2rem,10vw,3rem)}.business-hero-copy .hero-actions .btn{width:100%}.business-cta-actions{width:100%}.business-cta-actions .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.business-link-card,.business-link-card .business-atlas{transition:none}.business-link-card:hover,.business-link-card:hover .business-atlas,.business-link-card:focus-visible{transform:none}.business-detail-figure .business-atlas,.business-hero .hero-fallback .business-atlas{animation:none}}
+

@@ -28,6 +28,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <script type="module" crossorigin src="/assets/main-DSKJZ0vT.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/main-BfrhnL7b.css">
+    <link rel="stylesheet" href="/assets/business-pages.css">
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -67,38 +68,38 @@
           </div>
           <div class="hero-visual" data-scene="business" aria-hidden="true">
             <div class="scene-fallback hero-fallback">
-              <picture>
-                <source type="image/webp" srcset="/stills/business-800.webp 800w, /stills/business-1600.webp 1600w, /stills/business-3200.webp 3200w" sizes="(max-width: 920px) 92vw, 52vw">
-                <img src="/stills/business-1600.png" width="1600" height="1000" alt="Supply-chain still for Polaris Group gold, diamonds and agri-commodities" decoding="async" fetchpriority="high">
-              </picture>
+              <div class="business-atlas business-atlas--overview" aria-hidden="true"></div>
             </div>
             <canvas class="scene-canvas" aria-hidden="true"></canvas>
           </div>
         </div>
       </section>
 
-      <section class="line-strip" aria-label="Business lines">
+      <section class="section business-directory-section" id="business-areas" aria-labelledby="business-areas-title">
         <div class="wrap">
-          <div class="section-head">
-            <h2>Our commodity businesses</h2>
+          <div class="section-head"><h2 id="business-areas-title">Our business areas</h2><p>Explore our commodity trading, mineral project development and international partnership activities.</p></div>
+          <div class="business-directory">
+            <a class="business-link-card" href="/business/gold-trading/">
+              <span class="business-atlas business-atlas--gold" aria-hidden="true"></span>
+              <span class="business-link-text"><strong>Gold Trading</strong><span>East African gold sourcing and trade enquiries.</span><span class="business-card-action">Explore business area <span aria-hidden="true">→</span></span></span>
+            </a>
+            <a class="business-link-card" href="/business/rough-diamonds/">
+              <span class="business-atlas business-atlas--diamond" aria-hidden="true"></span>
+              <span class="business-link-text"><strong>Rough Diamond Trading</strong><span>Rough diamond sourcing and trade in the Antwerp region.</span><span class="business-card-action">Explore business area <span aria-hidden="true">→</span></span></span>
+            </a>
+            <a class="business-link-card" href="/business/mining-mineral-processing/">
+              <span class="business-atlas business-atlas--mining" aria-hidden="true"></span>
+              <span class="business-link-text"><strong>Mining &amp; Mineral Processing</strong><span>Tanzania mining-sector collaboration and mineral processing.</span><span class="business-card-action">Explore business area <span aria-hidden="true">→</span></span></span>
+            </a>
+            <a class="business-link-card" href="/business/agricultural-commodities/">
+              <span class="business-atlas business-atlas--agri" aria-hidden="true"></span>
+              <span class="business-link-text"><strong>Agricultural Commodities</strong><span>Rice, sugar, edible oils and agricultural commodities.</span><span class="business-card-action">Explore business area <span aria-hidden="true">→</span></span></span>
+            </a>
+            <a class="business-link-card" href="/business/strategic-partnerships/">
+              <span class="business-atlas business-atlas--partnership" aria-hidden="true"></span>
+              <span class="business-link-text"><strong>Strategic Partnerships</strong><span>Corporate collaboration across the international trade network.</span><span class="business-card-action">Explore business area <span aria-hidden="true">→</span></span></span>
+            </a>
           </div>
-        </div>
-        <div class="wrap line-strip-inner">
-          <article class="gold-chip">
-            <span class="gold-chip-icon" aria-hidden="true"></span>
-            <strong>Precious metals</strong>
-          </article>
-          <article class="gold-chip">
-            <span class="gold-chip-icon" aria-hidden="true"></span>
-            <strong>Diamonds &amp; gemstones</strong>
-          </article>
-          <article class="gold-chip">
-            <span class="gold-chip-icon" aria-hidden="true"></span>
-            <span>
-              <strong>Agri-commodities</strong>
-              <span class="gold-chip-detail">Sunflower oil, soya, corn and wheat (Ukraine); rice, sugar and edible oils (India)</span>
-            </span>
-          </article>
         </div>
       </section>
 
@@ -415,3 +416,4 @@
     </footer>
   </body>
 </html>
+
