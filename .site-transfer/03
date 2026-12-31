@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Polaris Group | Indian-Founded Commodities Group</title>
+    <meta name="description" content="Meet Polaris Group, founded in India in 2014 by Bhushan Khandekar. Discover the leadership team and our headquarters in Orlando, Florida.">
+    <link rel="canonical" href="https://www.polarisgroup.be/about/">
+    <meta name="theme-color" content="#0b1220">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Polaris Group of Companies">
+    <meta property="og:url" content="https://www.polarisgroup.be/about/">
+    <meta property="og:title" content="About Polaris Group | Indian-Founded Commodities Group">
+    <meta property="og:description" content="Meet Polaris Group, founded in India in 2014 by Bhushan Khandekar. Discover the leadership team and our headquarters in Orlando, Florida.">
+    <meta property="og:image" content="https://www.polarisgroup.be/og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Polaris Group | Indian-Founded Commodities Group">
+    <meta name="twitter:description" content="Meet Polaris Group, founded in India in 2014 by Bhushan Khandekar. Discover the leadership team and our headquarters in Orlando, Florida.">
+    <meta name="twitter:image" content="https://www.polarisgroup.be/og.jpg">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <script type="module" crossorigin src="/assets/main-DSKJZ0vT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-BfrhnL7b.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/">
+          <picture>
+            <source srcset="/logo-emblem.webp" type="image/webp">
+            <img class="brand-mark" src="/logo-emblem.png" width="54" height="44" alt="Polaris Group of Companies">
+          </picture>
+          <span class="brand-text">
+            <span class="brand-name">Polaris</span>
+            <span class="brand-sub">Group of Companies</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/about/" aria-current="page">About</a>
+          <a href="/business/">Business</a>
+          <a href="/presence/">Presence</a>
+          <a href="/responsibility/">Responsibility</a>
+          <a class="nav-cta" href="/contact/">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero about-hero">
+        <div class="wrap page-hero-grid">
+          <div>
+            <p class="eyebrow">Our purpose, values &amp; ambition</p>
+            <h1>An Indian-founded commodities group connecting global markets.</h1>
+            <p class="lead">Founded in India in 2014 and headquartered in Orlando, Florida, Polaris Group connects natural resources and commodities with international markets. See <a href="/presence/">our presence across 10 countries</a>.</p>
+          </div>
+          <div class="hero-visual" data-scene="about" aria-hidden="true">
+            <div class="scene-fallback hero-fallback">
+              <picture>
+                <source type="image/webp" srcset="/stills/about-800.webp 800w, /stills/about-1600.webp 1600w, /stills/about-3200.webp 3200w" sizes="(max-width: 920px) 92vw, 52vw">
+                <img src="/stills/about-1600.png" width="1600" height="1000" alt="Cut diamond still for the About page of Polaris Group" decoding="async" fetchpriority="high">
+              </picture>
+            </div>
+            <canvas class="scene-canvas" aria-hidden="true"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Why we exist</p>
+            <h2>To transform the precious metals &amp; stones industry.</h2>
+            <p>We are rewriting the narrative of mining — equity instead of exploitation, transparency instead of opacity, and lasting prosperity instead of short-term gain.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Our core values</h2>
+          </div>
+          <div class="value-grid">
+            <article class="card value-card">
+              <p class="kicker">01</p>
+              <h3>Ethical sourcing, no compromises</h3>
+              <p>Zero tolerance for child labour and conflict minerals. Every gem and metal is documented and verified from mine to market.</p>
+            </article>
+            <article class="card value-card">
+              <p class="kicker">02</p>
+              <h3>Community first</h3>
+              <p>Legal trading platforms that give African mining communities fair value for their resources, plus investment in local skills, healthcare and infrastructure.</p>
+            </article>
+            <article class="card value-card">
+              <p class="kicker">03</p>
+              <h3>Radical transparency</h3>
+              <p>Partners and buyers get clear data on sourcing, labour practices and environmental impact, supported by technology that proves origin and purity.</p>
+            </article>
+            <article class="card value-card">
+              <p class="kicker">04</p>
+              <h3>Sustainability as standard</h3>
+              <p>Restoring land after extraction, and working towards low-impact, lower-carbon operations powered by renewables.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="leadership">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Leadership</p>
+            <h2>Our leadership team</h2>
+            <p>Bhushan Khandekar, Group Founder and CEO, established Polaris Group of Companies in 2014.</p>
+          </div>
+          <div class="leadership-grid">
+            <article class="leader-card">
+              <div class="leader-photo">
+                <picture>
+                  <source srcset="/team/sajid-munir.webp" type="image/webp">
+                  <img src="/team/sajid-munir.png" width="84" height="84" alt="Sajid Munir">
+                </picture>
+              </div>
+              <h3>Sajid Munir</h3>
+              <p class="role">Director &amp; Strategic Investor</p>
+              <p>Based in the United States, Sajid Munir is an accomplished businessman with a strong real estate portfolio. Through his business experience and senior network, he supports Polaris Group with strategic guidance, capital relationships and cross-border growth opportunities.</p>
+            </article>
+            <article class="leader-card">
+              <div class="leader-photo">
+                <picture>
+                  <source srcset="/team/bhushan-khandekar.webp" type="image/webp">
+                  <img src="/team/bhushan-khandekar.png" width="84" height="84" alt="Bhushan Khandekar">
+                </picture>
+              </div>
+              <h3>Bhushan Khandekar</h3>
+              <p class="role">Founder &amp; CEO</p>
+              <p>He has more than 15 years of international leadership across Europe, Ukraine, China, Africa and the Middle East. A visionary founder, social activist and global strategist, he links innovation with community upliftment through cross-border collaborations, including Indo-Russian-Ukrainian initiatives, to bring forward-thinking technologies to developing nations. In Africa’s diamond and gold sectors he champions ethical sourcing, fair trade and full traceability, and partners with local governments and NGOs to reinvest mineral wealth into education, healthcare and local infrastructure.</p>
+            </article>
+            <article class="leader-card">
+              <div class="leader-photo">
+                <picture>
+                  <source srcset="/team/ajay-jain.webp" type="image/webp">
+                  <img src="/team/ajay-jain.png" width="84" height="84" alt="Ajay Jain">
+                </picture>
+              </div>
+              <h3>Ajay Jain</h3>
+              <p class="role">Associate Partner</p>
+              <p>A business strategist with over 30 years of cross-industry experience in textiles, real estate and marketing, he guides operational excellence and sustainable growth. He has led SMEs and larger corporations, including entrepreneurial ventures in Pali, Rajasthan, and business acquisition for mid-sized real estate firms in Mumbai. His expertise covers strategic planning, vendor negotiations, turnaround strategies and government liaison, and he supports charitable giving and environmental sustainability initiatives.</p>
+            </article>
+            <article class="leader-card">
+              <div class="leader-photo">
+                <picture>
+                  <source srcset="/team/volodymyr-kalashnikov.webp" type="image/webp">
+                  <img src="/team/volodymyr-kalashnikov.png" width="84" height="84" alt="Volodymyr Kalashnikov">
+                </picture>
+              </div>
+              <h3>Volodymyr Kalashnikov</h3>
+              <p class="role">Legal Compliance Officer</p>
+              <p>A retired General of the Ukrainian Army with a formal education in law, he oversees regulatory compliance, corporate governance and risk management across East Africa. He is based in Uganda after a tenure in Tanzania, and pairs military-grade operational discipline and AML and due-diligence oversight with technical proficiency in rough diamond grading, valuation and provenance verification. His on-the-ground leadership makes sure cross-border operations meet local statutes, international trade standards and the highest ethical benchmarks.</p>
+            </article>
+            <article class="leader-card">
+              <div class="leader-photo">
+                <picture>
+                  <source srcset="/team/syad-habib-hashami.webp" type="image/webp">
+                  <img src="/team/syad-habib-hashami.png" width="84" height="84" alt="Syad Habib Hashami">
+                </picture>
+              </div>
+              <h3>Syad Habib Hashami</h3>
+              <p class="role">International Relationship Manager</p>
+              <p>He has more than 25 years in international relations, global trade and education, and connects high-level investors, government officials and transformative ventures. He played a pivotal role in establishing and accrediting numerous universities, including Al Fatima University, which is dedicated to empowering underprivileged communities. Over the past three years he has expanded into international precious metals and gold mining, using a global network to forge partnerships across education, infrastructure and commodities.</p>
+            </article>
+            <article class="leader-card">
+              <div class="leader-photo">
+                <picture>
+                  <source srcset="/team/sonia-hubloux.webp" type="image/webp">
+                  <img src="/team/sonia-hubloux.png" width="84" height="84" alt="Sonia Hubloux">
+                </picture>
+              </div>
+              <h3>Sonia Hubloux</h3>
+              <p class="role">International Relationship Manager</p>
+              <p>Based in Belgium, she specialises in cross-border wealth advisory, alternative assets and bespoke stewardship for ultra-high-net-worth individuals, family offices and private investors. Working across Europe, the Middle East and the Americas, she advises on physical and structured commodities, prime European real estate acquisitions and museum-quality art collection curation. Her work is anchored in discretion, clarity and continuity, and builds resilient, diversified portfolios that preserve generational value.</p>
+            </article>
+            <article class="leader-card">
+              <div class="leader-photo">
+                <picture>
+                  <source srcset="/team/austin-dsouza.webp" type="image/webp">
+                  <img src="/team/austin-dsouza.png" width="84" height="84" alt="Austin D'Souza">
+                </picture>
+              </div>
+              <h3>Austin D’Souza</h3>
+              <p class="role">Financial Manager</p>
+              <p>He has over 25 years of executive experience across pharmaceuticals, financial services, real estate and investments. He is Promoter &amp; CEO of PGIL in Dubai and was formerly Executive Director of Aaquaries Global Industries Ltd. He has a proven record of raising institutional funds, driving corporate governance and doubling consolidated turnover within a single year, was named Most Promising Pharma Entrepreneur of the Year 2023, and leads financial strategy, value creation and operational rigour.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Our ambition</p>
+            <h2>Our goals for responsible trade by 2030.</h2>
+            <p>By 2030, we aim to:</p>
+          </div>
+          <ol class="roadmap">
+            <li class="card milestone">
+              <p class="kicker">2030</p>
+              <p>Launch 10+ community trade hubs across Africa</p>
+            </li>
+            <li class="card milestone">
+              <p class="kicker">2030</p>
+              <p>Replace grey-market trading with certified, audited supply chains</p>
+            </li>
+            <li class="card milestone">
+              <p class="kicker">2030</p>
+              <p>Unite miners, governments and luxury brands under a shared code of ethics</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="wrap cta-inner">
+          <div>
+            <p class="eyebrow">Join the movement</p>
+            <p class="lead">Partner or buyer — your choices shape the future. Together, we can prove that ethics and excellence are inseparable.</p>
+            <p class="cta-tagline">Respect, traded with integrity.</p>
+          </div>
+          <a class="btn btn-gold" href="/contact/">Partner with us</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <!-- PLACEHOLDER: logo files /logo-emblem.png, /logo-emblem.webp, /logo-lockup.png and /logo-lockup.webp are derived from the supplied high-resolution mark. Swap those files if a later master is provided. Web versions lighten only the registration mark so it stays visible on navy. Do not redraw, recolour or distort the emblem. -->
+          <a class="footer-logo" href="/">
+            <picture>
+              <source srcset="/logo-lockup.webp" type="image/webp">
+              <img src="/logo-lockup.png" width="132" height="140" alt="Trump Ace" loading="lazy">
+            </picture>
+          </a>
+          <strong>Polaris Group of Companies</strong>
+          <p>Founded in India in 2014. Headquartered in Orlando, Florida, USA.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/about/">About</a>
+          <a href="/business/">Business areas</a>
+          <a href="/presence/">Global presence</a>
+          <a href="/responsibility/">Responsible operations</a>
+          <a href="/contact/">Contact</a>
+          <a href="/legal/">Legal notice</a>
+          <a href="/terms/">Terms of use</a>
+          <a href="/privacy/">Privacy Policy</a>
+        </nav>
+        <div class="footer-contact">
+          <a data-contact-email href="mailto:info@polarissgroup.com">info@polarissgroup.com</a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/company/polarisgroupinternation/" target="_blank" rel="noopener" aria-label="Polaris Group on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap fine">
+        <p>© <span data-year>2026</span> Polaris Group of Companies. Corporate information only. This site uses no cookies.</p>
+        <p class="legal-line">Golden Nile Holdings LLC · EIN 43-3164314 · 10407 Rocket Boulevard, Orlando, FL 32824, USA · <a href="/legal/">Legal notice</a> · <a href="/terms/">Terms of use</a> · <a href="/privacy/">Privacy</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

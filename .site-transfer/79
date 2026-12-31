@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Terms of Use | Polaris Group</title>
+    <meta name="description" content="Terms of use for www.polarisgroup.be. The site provides corporate information only and is not an investment or trading offer.">
+    <link rel="canonical" href="https://www.polarisgroup.be/terms/">
+    <meta name="theme-color" content="#0b1220">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Polaris Group of Companies">
+    <meta property="og:url" content="https://www.polarisgroup.be/terms/">
+    <meta property="og:title" content="Terms of Use | Polaris Group">
+    <meta property="og:description" content="Terms of use for www.polarisgroup.be. The site provides corporate information only and is not an investment or trading offer.">
+    <meta property="og:image" content="https://www.polarisgroup.be/og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Terms of Use | Polaris Group">
+    <meta name="twitter:description" content="Terms of use for www.polarisgroup.be. The site provides corporate information only and is not an investment or trading offer.">
+    <meta name="twitter:image" content="https://www.polarisgroup.be/og.jpg">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <script type="module" crossorigin src="/assets/main-DSKJZ0vT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-BfrhnL7b.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/">
+          <picture>
+            <source srcset="/logo-emblem.webp" type="image/webp">
+            <img class="brand-mark" src="/logo-emblem.png" width="54" height="44" alt="Polaris Group of Companies">
+          </picture>
+          <span class="brand-text">
+            <span class="brand-name">Polaris</span>
+            <span class="brand-sub">Group of Companies</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/about/">About</a>
+          <a href="/business/">Business</a>
+          <a href="/presence/">Presence</a>
+          <a href="/responsibility/">Responsibility</a>
+          <a class="nav-cta" href="/contact/">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="wrap">
+          <p class="eyebrow">Terms</p>
+          <h1>Terms of use</h1>
+          <p class="lead">These terms apply to www.polarisgroup.be. The publisher is Golden Nile Holdings LLC (Florida).</p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0.4rem;">
+        <div class="wrap prose privacy-prose">
+          <h2>Acceptance</h2>
+          <p>By using www.polarisgroup.be you accept these terms.</p>
+
+          <div class="terms-offer">
+            <h2>No investment or trading offer</h2>
+            <p>Nothing on this website is an offer, solicitation or recommendation to buy, sell or invest in any security, commodity, precious metal, gemstone or financial product, or to enter into any transaction. Any business is subject to separate written agreements, due diligence and applicable law (KYC/AML).</p>
+          </div>
+
+          <h2>Market data</h2>
+          <p>Prices and reserve figures are indicative, from third-party sources, may be delayed or inaccurate, and are not trading quotes.</p>
+
+          <h2>Information only</h2>
+          <p>The content is general corporate information and may change without notice. Forward-looking statements, such as the 2030 ambition, are aims, not guarantees.</p>
+
+          <h2>Intellectual property</h2>
+          <p>The content and the registered Trump Ace logo ® may not be reused without permission.</p>
+
+          <h2>External links</h2>
+          <p>We aren't responsible for third-party sites.</p>
+
+          <h2>Liability</h2>
+          <p>To the extent permitted by law, there's no liability for use of the site.</p>
+
+          <h2>Governing law</h2>
+          <p>These terms are governed by Belgian law and the courts of Antwerp.</p>
+
+          <h2>Contact</h2>
+          <p>Questions about these terms: <a data-contact-email href="mailto:info@polarissgroup.com">info@polarissgroup.com</a>.</p>
+
+          <p class="note">Last updated: 30 December 2026</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <!-- PLACEHOLDER: logo files /logo-emblem.png, /logo-emblem.webp, /logo-lockup.png and /logo-lockup.webp are derived from the supplied high-resolution mark. Swap those files if a later master is provided. Web versions lighten only the registration mark so it stays visible on navy. Do not redraw, recolour or distort the emblem. -->
+          <a class="footer-logo" href="/">
+            <picture>
+              <source srcset="/logo-lockup.webp" type="image/webp">
+              <img src="/logo-lockup.png" width="132" height="140" alt="Trump Ace" loading="lazy">
+            </picture>
+          </a>
+          <strong>Polaris Group of Companies</strong>
+          <p>Founded in India in 2014. Headquartered in Orlando, Florida, USA.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/about/">About</a>
+          <a href="/business/">Business areas</a>
+          <a href="/presence/">Global presence</a>
+          <a href="/responsibility/">Responsible operations</a>
+          <a href="/contact/">Contact</a>
+          <a href="/legal/">Legal notice</a>
+          <a href="/terms/" aria-current="page">Terms of use</a>
+          <a href="/privacy/">Privacy Policy</a>
+        </nav>
+        <div class="footer-contact">
+          <a data-contact-email href="mailto:info@polarissgroup.com">info@polarissgroup.com</a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/company/polarisgroupinternation/" target="_blank" rel="noopener" aria-label="Polaris Group on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap fine">
+        <p>© <span data-year>2026</span> Polaris Group of Companies. Corporate information only. This site uses no cookies.</p>
+        <p class="legal-line">Golden Nile Holdings LLC · EIN 43-3164314 · 10407 Rocket Boulevard, Orlando, FL 32824, USA · <a href="/legal/">Legal notice</a> · <a href="/terms/" aria-current="page">Terms of use</a> · <a href="/privacy/">Privacy</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
