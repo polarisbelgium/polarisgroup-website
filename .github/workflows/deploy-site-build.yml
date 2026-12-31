@@ -1,0 +1,25 @@
+name: Apply approved website build
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/deploy-site-build.yml]
+permissions:
+  contents: write
+concurrency:
+  group: apply-polaris-site-build
+  cancel-in-progress: false
+jobs:
+  apply:
+    if: github.repository == 'polarisbelgium/polarisgroup-website' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify and apply new website
+        run: |
+          python3 .site-transfer/apply.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41882+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Complete Polaris Group East Africa gold trading wording update'
+          git push origin HEAD:refs/heads/main
