@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.polarisgroup.be/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.polarisgroup.be/about/</loc>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://www.polarisgroup.be/business/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.polarisgroup.be/presence/</loc>
@@ -35,5 +35,25 @@
   <url>
     <loc>https://www.polarisgroup.be/privacy/</loc>
     <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.polarisgroup.be/business/gold-trading/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.polarisgroup.be/business/rough-diamonds/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.polarisgroup.be/business/mining-mineral-processing/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.polarisgroup.be/business/agricultural-commodities/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.polarisgroup.be/business/strategic-partnerships/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>
